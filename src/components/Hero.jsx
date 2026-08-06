@@ -3,7 +3,7 @@ import assets from '../assets/assets'
 
 const Hero = () => {
   return (
-    <div className='flex items-center flex-col py-20 text-gray-700 dark:text-white gap-6 sm:px-12 lg:px-24 xl:px-40 text-center w-full overflow-hidden'>
+    <div className='flex items-center flex-col py-20 text-gray-700 dark:text-white gap-6 sm:px-12 lg:px-24 xl:px-40 text-center w-full overflow-hidden px-2'>
 
         <div className='flex items-center rounded-full border border-gray-300 p-1.5 gap-2 pr-4'>
             <img src={assets.group_profile} className='w-20' alt="" />
