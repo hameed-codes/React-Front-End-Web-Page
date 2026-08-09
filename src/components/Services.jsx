@@ -37,9 +37,11 @@ const Services = () => {
 
         <div className='flex flex-col md:grid grid-cols-2'>
             {servicesData.map((service, index)=> {
-                <ServiceCard key={index} service={service} index={index}/>
+                return <ServiceCard key={index} service={service} index={index}/>
             })}
         </div>
+
+
       
     </div>
   )
