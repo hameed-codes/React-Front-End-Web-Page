@@ -4,6 +4,9 @@ import Hero from './components/Hero'
 import TrustedBySection from './components/TrustedBySection'
 import Services from './components/Services'
 import OurWork from './components/OurWork'
+import Team from './components/Team'
+import Contact from './components/Contact'
+import Footer from './components/Footer'
 
 const App = () => {
 
@@ -17,7 +20,10 @@ const App = () => {
       <TrustedBySection/>
       <Services/>
       <OurWork/>
-      
+      <Team/>
+      <Contact/>
+      <Footer theme={theme}/>
+
     </div>
   )
 }
