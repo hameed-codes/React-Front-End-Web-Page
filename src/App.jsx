@@ -16,6 +16,7 @@ const App = () => {
       <Hero/>
       <TrustedBySection/>
       <Services/>
+      <OurWork/>
       
     </div>
   )
