@@ -6,7 +6,7 @@ import Services from './components/Services'
 import OurWork from './components/OurWork'
 import Team from './components/Team'
 import Contact from './components/Contact'
-// import Footer from './components/Footer'
+import Footer from './components/Footer'
 
 const App = () => {
 
@@ -22,6 +22,7 @@ const App = () => {
       <OurWork/>
       <Team/>
       <Contact/>
+      <Footer theme={theme}/>
       
 
     </div>
