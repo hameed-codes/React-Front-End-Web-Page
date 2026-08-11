@@ -1,6 +1,7 @@
 import React from 'react'
 import { company_logos } from '../assets/assets'
 
+// simple section below the hero section 
 const TrustedBySection = () => {
   return (
     <div className='text-gray-700 dark:text-white/80 flex flex-col items-center sm:px-12 lg:px-24 xl:px-48 gap-5' >

@@ -9,6 +9,7 @@ const Contact = () => {
         <Title title={'Reach out to us'} desc={'From strategy to execution, we craft digital solutions that move your business forward.'} />
 
         <form action="" className='grid sm:grid-cols-2 gap-3 sm:gap-5 max-w-3xl w-full'>
+            {/* Name  */}
             <div>
                 <p className='mb-2 text-sm font-md'>Your name</p>
                 <div className='border rounded-lg border-gray-300 dark:border-gray-600 pl-3 flex items-center'>
@@ -17,6 +18,7 @@ const Contact = () => {
                 </div>
             </div>
 
+            {/* email  */}
             <div>
                 <p className='mb-2 text-sm font-md'>Email ID</p>
                 <div className='border rounded-lg border-gray-300 dark:border-gray-600 pl-3 flex items-center'>
@@ -25,11 +27,14 @@ const Contact = () => {
                 </div>
             </div>
 
+
+            {/* message portion */}
             <div className='sm:col-span-2'>
                 <p className='text-sm mb-2 font-md' >Message</p>
                 <textarea name='message' rows={10} className='border border-gray-300 dark:border-gray-600 rounded-lg outline-none p-3 w-full' placeholder='Enter your message here' ></textarea>
             </div>
 
+            {/* submission btn  */}
             <button className='rounded-3xl bg-primary  flex gap-2 py-3 px-8 cursor-pointer hover:scale-102 transition-all duration-300 text-sm w-max text-white' >Submit <img src={assets.arrow_icon} alt="" className='w-4' /></button>
 
         </form>

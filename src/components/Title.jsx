@@ -1,5 +1,6 @@
 import React from 'react'
 
+// often used title across the page 
 const Title = ({title, desc}) => {
   return (
     <div className='flex flex-col gap-7 items-center mb-15'>

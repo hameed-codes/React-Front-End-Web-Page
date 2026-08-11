@@ -11,6 +11,7 @@ const Team = () => {
 
             <div className='grid grid-cols-2 md:grid-cols-3 xl:grid-cols-4 gap-5'>
                 {
+                    // data imported from assest.jsx 
                     teamData.map((member, index) => (
                         <div key={index} className='flex max-sm:flex-col items-center border border-gray-100 shadow-xl dark:border-gray-700 bg-white rounded-xl dark:bg-gray-900 shadow-gray-100 dark:shadow-white/5 hover:scale-103 transition-all duration-400 p-4'>
                             <img src={member.image} alt="" className='rounded-full size-12 sm:mr-3 mb-2' />

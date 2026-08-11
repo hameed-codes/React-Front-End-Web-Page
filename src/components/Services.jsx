@@ -31,10 +31,11 @@ const Services = () => {
   return (
     <div id='services' className='flex relative flex-col px-4 sm:px-12 lg:px-24 xl:px-40 items-center gap-7 text-gray-700 dark:text-white pt-20 sm:pt-20 lg:pt-30'>
 
+        {/* blury image visile in light mode  */}
         <img src={assets.bgImage2} alt="" className='absolute -z-1 -top-110 -left-70 dark:hidden' />
-
         <Title title={'How can we help?'} desc={'From strategy to execution to execution, we craft digital solutions that move your business forward'}/>
 
+        {/* sericeCards are used here */}
         <div className='flex flex-col md:grid grid-cols-2'>
             {servicesData.map((service, index)=> {
                 return <ServiceCard key={index} service={service} index={index}/>

@@ -1,7 +1,9 @@
+/* Google font  */
 @import url('https://fonts.googleapis.com/css2?family=Manrope:wght@200..800&display=swap');
 
 @import "tailwindcss";
 
+/* this line ensures tailwind css follows the your preferd color scheme rather then using the systems default theme */
 @custom-variant dark (&:where(.dark, .dark *));
 
 * {

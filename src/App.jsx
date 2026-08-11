@@ -10,6 +10,7 @@ import Footer from './components/Footer'
 
 const App = () => {
 
+  // if theme key is resent, it will fetech its value elese the theme will be set to light by default 
   const [theme, setTheme] = useState( localStorage.getItem('theme') ? localStorage.getItem('theme') : 'light')
 
   return (

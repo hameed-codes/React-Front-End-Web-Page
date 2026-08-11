@@ -4,6 +4,7 @@ import assets from '../assets/assets'
 
 const OurWork = () => {
 
+    // work data stored in an array of objects later used
     const workData = [
         {
             title: 'Mobile App Marketing',
@@ -27,8 +28,10 @@ const OurWork = () => {
 
         <Title title={'Our latest work'} desc={'From strategy to execution, we craft digital solutions that move your business forward.'} />
 
+        {/* grid display of 'our work' section */}
         <div className='grid sm:grid-cols-2 lg:grid-cols-3 gap-7 p-1'>
-            {
+            {   
+                // uses the data from the array 
                 workData.map((work, index)=>(
                     <div className='hover:scale-105 transition-all duration-500'>
                         <img src={work.image} alt="" className='rounded' />
