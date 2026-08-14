@@ -7,6 +7,7 @@ import OurWork from './components/OurWork'
 import Team from './components/Team'
 import Contact from './components/Contact'
 import Footer from './components/Footer'
+import { Toaster } from 'react-hot-toast'
 
 const App = () => {
 
@@ -16,6 +17,7 @@ const App = () => {
   return (
     <div className='dark:bg-black relative'>
 
+      <Toaster/>
       <Navbar theme={theme} setTheme={setTheme} />
       <Hero/>
       <TrustedBySection/>

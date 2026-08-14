@@ -19,7 +19,7 @@ const Navbar = ({theme, setTheme}) => {
             <img src={assets.close_icon} className='w-5 absolute top-5 right-5 sm:hidden' alt="" onClick={()=> {setSideBarpen(false)}}/>
 
 
-            <a onClick={()=> {setSideBarpen(false)}} href="#home" className='sm:hover:border-b'>Home</a>
+            <a onClick={()=> {setSideBarpen(false)}} href="#" className='sm:hover:border-b'>Home</a>
             <a onClick={()=> {setSideBarpen(false)}} href="#services" className='sm:hover:border-b'>Services</a>
             <a onClick={()=> {setSideBarpen(false)}} href="#our-work" className='sm:hover:border-b'>Our Work</a>
             <a onClick={()=> {setSideBarpen(false)}} href="#contact-us" className='sm:hover:border-b'>Contact Us</a>
