@@ -8,6 +8,9 @@ const Contact = () => {
 
     const [result, setResult] = useState("");
 
+
+    // Email functionality from web3forms
+
     const onSubmit = async (event) => {
         event.preventDefault();
         const formData = new FormData(event.target);
@@ -18,6 +21,7 @@ const Contact = () => {
             body: formData
         });
 
+        // toast alert 
         const data = await response.json();
         setResult(data.success ? toast.success("Thank for contacting us") : toast.error("Error submission!"));
     };
